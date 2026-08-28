@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "ClipMuxer Mobile",
+    "slug": "clipmuxer-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.clipmuxer.mobile",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0b1220"
+      }
+    },
+    "plugins": [
+      "munim-ffmpeg"
+    ]
+  }
+}
